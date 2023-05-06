@@ -3,7 +3,7 @@
 ## Installation
 Install the package from nuget here: https://www.nuget.org/packages/CatBox.NET/
 ```
-dotnet add package CatBox.NET --version 0.2.0
+dotnet add package CatBox.NET --version 0.3.0
 ```
 
 ## Setup
